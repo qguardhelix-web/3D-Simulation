@@ -1,0 +1,837 @@
+# QGUARD HELIX — INTERACTIVE 3D QUANTUM THREAT SIMULATION & POST-QUANTUM DEFENSE EXPERIENCE
+
+## 1. PROJECT OBJECTIVE
+
+Act as a Senior 3D WebGL Developer, Creative Technologist, Cybersecurity Architect, Motion Graphics Designer, and Interactive Experience Engineer.
+
+Design and develop a visually spectacular, premium, enterprise-grade, fully interactive 3D Quantum Threat Simulation and Post-Quantum Defense Walkthrough for QGUARD HELIX.
+
+The experience must visually demonstrate:
+
+1. How classical cryptography currently protects digital infrastructure.
+2. How a sufficiently powerful, cryptographically relevant quantum computer could compromise vulnerable public-key cryptography.
+3. How Shor's Algorithm threatens RSA, ECC, ECDH, ECDSA, and other public-key cryptographic systems based on factoring and discrete logarithms.
+4. How certificates, PKI infrastructure, TLS connections, cryptographic libraries, software dependencies, APIs, code-signing systems, and enterprise applications could become exposed.
+5. How Harvest Now, Decrypt Later (HNDL) attacks create long-term confidentiality risks.
+6. How QGUARD HELIX discovers, identifies, assesses, prioritizes, remediates, migrates, validates, and continuously monitors these cryptographic vulnerabilities.
+7. How Post-Quantum Cryptography (PQC) protects organizations against future quantum threats.
+
+The experience should feel like entering a futuristic quantum computing laboratory, witnessing a conceptual cryptographic attack simulation, exploring an organization's exposed digital infrastructure, and then watching QGUARD HELIX transform that infrastructure into a quantum-resilient environment.
+
+**This must be an actual interactive 3D web experience, not a static landing page, prerecorded video, or collection of animated images.**
+
+The user must be able to explore the environments, control the simulations, interact with cryptographic objects, trigger animations, examine vulnerabilities, and experience the entire quantum security transformation.
+
+---
+
+## 2. BRAND IDENTITY AND VISUAL DIRECTION
+
+Brand: QGUARD HELIX  
+Product: Quantum Cyber Defense Platform  
+Tagline: Securing the Present. Preparing the Quantum Future!
+
+Visual direction:
+- Premium enterprise-grade futuristic cybersecurity aesthetic.
+- Deep Midnight Navy backgrounds.
+- Electric cyan and neon light blue.
+- Quantum violet and luminous purple.
+- Subtle white and silver glassmorphism.
+- Cinematic volumetric lighting.
+- Photorealistic 3D objects.
+- Advanced holographic interfaces.
+- Animated quantum particles.
+- Floating cryptographic data.
+- Glowing interconnected network infrastructure.
+- Advanced motion graphics and smooth camera transitions.
+
+Use the official QGUARD HELIX logo and existing brand assets from the repository.
+
+Create a visually recognizable Quantum Helix Core: a central 3D quantum-inspired structure representing the relationship between quantum threats, cryptographic exposure, and post-quantum defense.
+
+The core should feature:
+- Rotating quantum rings.
+- Animated qubits and circuit pathways.
+- Floating cryptographic symbols.
+- Continuously flowing encryption keys and hashes.
+- Animated hexadecimal and binary streams.
+- Luminous data pathways.
+- Quantum particles circulating around the structure.
+- Dynamic energy pulses traveling through interconnected systems.
+
+The visual experience must look like a premium enterprise cybersecurity product, not a generic science-fiction game.
+
+---
+
+## 3. EXPERIENCE STRUCTURE — INTERACTIVE 3D ENVIRONMENTS
+
+Create a full-screen interactive experience with a navigable 3D environment.
+
+Use an isometric overview as the starting point. The environment should represent an interconnected enterprise digital infrastructure, with distinct environments connected through glowing data pathways.
+
+The camera must transition smoothly between environments without abrupt scene cuts whenever motion support is available.
+
+The walkthrough must contain the following stages.
+
+### NODE 0 — THE DIGITAL WORLD
+
+**Title: The Connected Digital Infrastructure**
+
+Start with a breathtaking isometric 3D representation of an enterprise digital ecosystem.
+
+Display interconnected:
+- Enterprise servers.
+- Cloud infrastructure.
+- Databases.
+- Websites and applications.
+- APIs and microservices.
+- Network gateways.
+- Digital certificates.
+- Software repositories.
+- Third-party vendors.
+- Cryptographic libraries.
+- End-user devices.
+
+Animate encrypted communications flowing through the infrastructure.
+
+Show:
+- RSA public and private key representations.
+- ECC key pairs.
+- Digital certificates.
+- TLS handshakes.
+- Encryption and decryption processes.
+- SHA-256 and SHA-384 hash representations.
+- Encrypted files and database records.
+
+Use glowing connections to illustrate how cryptographic algorithms protect information flowing between systems.
+
+Allow the visitor to click on any infrastructure component to explore its cryptographic role.
+
+**Narration:**
+
+"Every day, organizations depend on cryptography to protect their digital identities, communications, applications, and sensitive information. But a new computing paradigm could fundamentally change the security assumptions behind today's public-key cryptography."
+
+### NODE 1 — THE QUANTUM COMPUTING LABORATORY
+
+**Title: The Quantum Threat Emerges**
+
+Transition the camera into a futuristic quantum computing laboratory.
+
+The centerpiece must be an enormous, photorealistic quantum computer surrounded by:
+- Quantum processing units.
+- Qubit arrays.
+- Quantum circuit pathways.
+- Entanglement visualizations.
+- Superposition animations.
+- Interference patterns.
+- Cryogenic-inspired hardware.
+- Floating mathematical equations.
+
+Display a visual comparison between:
+
+CLASSICAL COMPUTING
+- Binary bits.
+- Conventional logic gates.
+- Traditional computing architecture.
+
+QUANTUM COMPUTING
+- Qubits.
+- Superposition.
+- Entanglement.
+- Quantum gates.
+- Quantum measurement.
+
+Create an animated comparison showing how quantum algorithms exploit quantum mechanical properties to solve certain mathematical problems more efficiently than known classical algorithms.
+
+When activated, illuminate the quantum computer and initiate the Quantum Threat Simulation.
+
+**Narration:**
+
+"Quantum computing introduces a fundamentally different approach to computation. Although today's quantum computers have not demonstrated the capability to break deployed public-key cryptography at scale, a sufficiently capable cryptographically relevant quantum computer could change the cybersecurity landscape."
+
+### NODE 2 — SHOR'S ALGORITHM: THE RSA AND ECC THREAT SIMULATION
+
+**Title: When Public-Key Cryptography Becomes Vulnerable**
+
+This must be one of the most visually impressive environments in the entire experience.
+
+Create a large, central holographic cryptographic attack simulation.
+
+Split the environment into two interactive demonstrations.
+
+**A. RSA Cryptographic Threat**
+
+Display:
+- RSA public key.
+- RSA private key.
+- Large modulus N.
+- Prime factorization concept.
+- RSA encryption process.
+- Encrypted ciphertext.
+
+Visual sequence:
+
+1. Show a message entering the RSA encryption process.
+2. Animate the public key encrypting the message.
+3. Display the encrypted ciphertext traveling through a network.
+4. Introduce a simulated cryptographically relevant quantum computer.
+5. Activate Shor's Algorithm.
+6. Display a conceptual quantum circuit and animated qubit states.
+7. Illustrate the factorization problem involving N = p × q.
+8. Show the conceptual recovery of the underlying prime factors.
+9. Reveal why recovering the underlying RSA secret would undermine the confidentiality or authentication assumptions that depend on the compromised key.
+
+Visually demonstrate the consequence: the simulated protected communication can no longer rely on the original RSA security assumption.
+
+Use dramatic but technically accurate motion graphics.
+
+**B. ECC Cryptographic Threat**
+
+Create a second demonstration showing:
+- Elliptic Curve Cryptography.
+- Public and private key relationships.
+- Elliptic curve mathematical representation.
+- Scalar multiplication.
+- Elliptic curve discrete logarithm problem.
+
+Visual sequence:
+
+1. Generate a conceptual elliptic curve.
+2. Display a private scalar and corresponding public point.
+3. Animate scalar multiplication.
+4. Activate a conceptual quantum attack using Shor's Algorithm.
+5. Illustrate the discrete logarithm problem becoming tractable to a sufficiently capable quantum computer.
+6. Show the implications for ECDH and ECDSA-based security.
+
+Display a warning indicating that RSA and ECC-based public-key mechanisms require migration planning.
+
+Include an interactive comparison between traditional classical resistance and the theoretical quantum threat.
+
+**Important:** This is an educational conceptual simulation, not an implementation of Shor's algorithm against actual cryptographic keys. Do not claim to execute real quantum computation, recover real private keys, or provide fabricated qubit counts and attack durations.
+
+### NODE 3 — CERTIFICATE, PKI, SOFTWARE LIBRARY AND SUPPLY-CHAIN EXPOSURE
+
+**Title: The Hidden Cryptographic Dependencies**
+
+Move the camera into an enormous holographic enterprise infrastructure containing interconnected cryptographic assets.
+
+This environment should reveal that cryptographic exposure extends beyond individual encryption algorithms.
+
+Create interactive 3D objects for:
+
+1. SSL/TLS certificates.
+2. Root certificate authorities.
+3. Intermediate certificate authorities.
+4. RSA certificates.
+5. ECDSA certificates.
+6. TLS handshakes.
+7. SSH authentication.
+8. VPN cryptography.
+9. Code-signing certificates.
+10. Software dependencies.
+11. Cryptographic libraries.
+12. Source-code cryptographic implementations.
+13. API authentication.
+14. Cloud key management systems.
+15. Third-party vendor integrations.
+
+Show a certificate chain as a vertically connected holographic structure:
+
+Root CA → Intermediate CA → Server Certificate → Application → End User.
+
+When the visitor selects a certificate, reveal:
+- Issuer.
+- Subject.
+- Public-key algorithm.
+- Key size or curve.
+- Signature algorithm.
+- Validity period.
+- Certificate-chain relationships.
+- Quantum exposure classification.
+- Recommended migration strategy.
+
+Show how an RSA or ECDSA-dependent certificate ecosystem may require coordinated PKI migration.
+
+Display software libraries and dependencies as connected building blocks. Highlight the use of vulnerable cryptographic primitives within applications and dependencies.
+
+Show how one vulnerable dependency can affect multiple applications and downstream systems.
+
+Allow visitors to click a dependency to reveal its conceptual cryptographic relationship and risk.
+
+Do not imply that certificates themselves are encryption algorithms. Explain that their embedded public keys and signatures, certificate authorities, trust chains, and validation processes must be considered during migration.
+
+### NODE 4 — HARVEST NOW, DECRYPT LATER
+
+**Title: Your Encrypted Data May Already Be a Target**
+
+Build a cinematic visualization showing encrypted data traveling across a global network.
+
+Show an attacker conceptually collecting and storing encrypted traffic for possible future decryption.
+
+Visual elements:
+- Encrypted packets.
+- TLS communication streams.
+- Archived ciphertext.
+- Financial transaction records.
+- Healthcare and identity information.
+- Government and enterprise data.
+- Long-term confidential records.
+
+Create an interactive timeline showing:
+
+TODAY:
+Sensitive information is encrypted using current cryptographic mechanisms.
+
+HARVEST:
+Encrypted traffic or stored ciphertext is collected and preserved by an adversary.
+
+FUTURE:
+A sufficiently capable quantum computer may undermine vulnerable public-key protection mechanisms and enable recovery of previously protected information in applicable scenarios.
+
+Add a slider to represent different data confidentiality lifetimes and retention requirements.
+
+Show how organizations with long-term sensitive information can face exposure even before a cryptographically relevant quantum computer exists.
+
+**Narration:**
+
+"The threat is not limited to tomorrow. Sensitive encrypted information intercepted today may remain valuable for years or decades. This is the concern behind Harvest Now, Decrypt Later."
+
+---
+
+## 4. NODE 5 — QGUARD HELIX DISCOVERY AND QUANTUM RISK ASSESSMENT
+
+**Title: Meet QGUARD HELIX**
+
+Transition into the QGUARD HELIX Quantum Cyber Defense environment.
+
+Introduce the Quantum Helix Core.
+
+Show QGUARD HELIX initiating its discovery engines and inspecting the enterprise infrastructure.
+
+Create six visually rich engine panels, using the actual engine identifiers, backend integrations, and status definitions found in the existing platform.
+
+Each engine must have:
+- Animated scanning visualization.
+- A moving scanning laser.
+- Flowing encryption keys and hashes.
+- Animated network connections.
+- Live status indicators.
+- Discovered cryptographic asset representations.
+- Risk classification.
+- Interactive results.
+
+The engines should visually communicate the discovery and analysis of:
+- Cryptographic assets.
+- RSA and ECC exposure.
+- TLS and SSH configurations.
+- Certificates and PKI.
+- Source-code cryptography.
+- Dependencies and libraries.
+- Third-party cryptographic risks.
+- HNDL exposure.
+
+Connect the simulation to the following QGUARD HELIX capabilities where they are implemented:
+
+- Quantum Risk Assessment Engine (QRAE).
+- Quantum Exposure Graph.
+- Harvest Now Risk Engine.
+- Cryptographic Bill of Materials Intelligence (CBOM).
+- Runtime Cryptographic Telemetry.
+- Quantum Readiness Assessment.
+
+Show animated assets being discovered and connected to their respective nodes in the Quantum Exposure Graph.
+
+An interactive exposure graph must reveal relationships between:
+- Applications.
+- Servers.
+- Certificates.
+- Cryptographic algorithms.
+- Dependencies.
+- Vendors.
+- APIs.
+- Data repositories.
+
+Display risk classifications and explain why an asset is considered exposed.
+
+Use actual backend data when integrating with the existing authenticated platform. For a public educational demonstration, use a clearly identified, deterministic simulated dataset.
+
+Never fabricate live scans, random asset counts, or backend findings.
+
+---
+
+## 5. NODE 6 — QGUARD HELIX POST-QUANTUM MIGRATION COMMAND CENTER
+
+**Title: Transforming Vulnerability Into Quantum Resilience**
+
+This must be the dramatic turning point of the experience.
+
+The environment begins with an exposed enterprise infrastructure.
+
+The QGUARD HELIX central quantum core activates.
+
+Animate the migration process across the entire digital architecture.
+
+Show vulnerable cryptographic connections being identified, isolated for migration planning, and progressively transitioned to post-quantum-compatible configurations.
+
+Introduce these standardized algorithms and illustrative migration approaches:
+
+**Key Establishment**
+- ML-KEM-512.
+- ML-KEM-768.
+- ML-KEM-1024.
+- Hybrid X25519 + ML-KEM-768 as an example of a hybrid key-establishment configuration.
+
+**Digital Signatures**
+- ML-DSA-44.
+- ML-DSA-65.
+- ML-DSA-87.
+- SLH-DSA as an alternative hash-based post-quantum signature family.
+
+**Symmetric Cryptography**
+- AES-256-GCM.
+- Appropriate key-management and derivation configurations.
+
+Animate the replacement of vulnerable cryptographic dependencies with suitable post-quantum alternatives.
+
+Visualize:
+- RSA key-establishment migration.
+- ECDH migration.
+- ECDSA signature migration.
+- Certificate and PKI transition planning.
+- TLS cryptographic configuration updates.
+- Cryptographic library upgrades.
+- Software dependency replacements.
+- Code-signing transition.
+- API and service integration updates.
+
+Demonstrate how hybrid cryptography can combine a classical key-establishment mechanism with a post-quantum KEM during transition, where the relevant protocols and implementations support it.
+
+Create an animated before-and-after comparison.
+
+BEFORE:
+- RSA-dependent cryptography.
+- ECC-dependent cryptography.
+- Vulnerable certificate configurations.
+- Legacy cryptographic dependencies.
+- Quantum exposure indicators.
+
+AFTER:
+- Suitable PQC key establishment.
+- Post-quantum digital signatures.
+- Updated certificate and PKI arrangements.
+- Compatible cryptographic dependencies.
+- Validated configurations.
+- Improved quantum readiness.
+
+Show migration progress through animated pathways extending from the QGUARD HELIX Core to every affected infrastructure component.
+
+Include interactive controls for:
+- Start Migration Simulation.
+- Pause Migration.
+- Review Migration Plan.
+- Validate Configuration.
+- Rollback Demonstration.
+
+These must operate as educational simulation controls unless connected to explicitly authorized real platform workflows.
+
+Never automatically modify actual production infrastructure from this public demonstration.
+
+---
+
+## 6. NODE 7 — QUANTUM-RESILIENT DIGITAL INFRASTRUCTURE
+
+**Title: The Quantum-Ready Future**
+
+The final environment should be visually spectacular.
+
+Return to a full isometric view of the enterprise infrastructure.
+
+Show the QGUARD HELIX quantum core at the center.
+
+Illuminate all successfully transitioned components with blue, cyan, and violet light.
+
+Display:
+- Post-quantum key-establishment pathways.
+- Updated digital signature workflows.
+- Validated certificates and trust relationships.
+- Improved cryptographic agility.
+- Updated dependencies.
+- Continuously monitored services.
+- Quantum exposure monitoring.
+- HNDL risk management.
+- Migration evidence.
+- Compliance reporting.
+
+Animate secure communication traveling between applications, services, servers, and users.
+
+The visual difference between the original exposed environment and the post-quantum-ready environment must be immediately recognizable.
+
+Create a final interactive security summary showing:
+- Assets assessed.
+- Cryptographic exposures identified.
+- Migration plans generated.
+- Configurations validated.
+- Outstanding risks.
+- Monitoring status.
+
+Only show illustrative figures in demonstration mode, clearly labeled as simulated. In live platform mode, derive these values from actual backend data.
+
+**Final Narration:**
+
+"The quantum era changes the assumptions behind digital security. QGUARD HELIX empowers organizations to discover their cryptographic exposure, understand their risks, plan their migration, implement post-quantum protection, and continuously validate their cryptographic resilience.
+
+QGUARD HELIX.
+
+Securing the Present. Preparing the Quantum Future!"
+
+---
+
+## 7. INTERACTIVE EXPERIENCE AND USER INTERFACE
+
+Create a premium interface overlay above the 3D environment.
+
+### Header
+
+- Official QGUARD HELIX logo.
+- Experience title: Quantum Threat Simulation.
+- Navigation tabs:
+  - 3D Overview.
+  - Walkthrough.
+  - Architecture Map.
+- Simulation status.
+- Restart Experience.
+- Exit Experience.
+
+### Camera Controls
+
+Support:
+- Mouse drag to look around.
+- WASD or arrow keys to navigate.
+- Mouse wheel to move between stops.
+- Smooth camera interpolation.
+- Click-to-focus 3D objects.
+- Interactive zoom where appropriate.
+- Minimap navigation.
+- Mobile touch and swipe gestures.
+
+### Scene Navigation
+
+Provide clickable stage indicators along the bottom.
+
+Stages:
+1. Digital Infrastructure.
+2. Quantum Computing.
+3. Shor's Algorithm.
+4. Cryptographic Exposure.
+5. HNDL Threat.
+6. QGUARD Discovery.
+7. PQC Migration.
+8. Quantum Resilience.
+
+The active stage should be highlighted.
+
+The user must be able to revisit previous environments at any time.
+
+### Simulation Controls
+
+Create interactive switches for:
+- Classical Cryptography.
+- Quantum Threat Visualization.
+- HNDL Threat.
+- Cryptographic Exposure.
+- PQC Migration.
+- Hybrid Cryptography.
+- Secure Infrastructure.
+
+Switches must update the scene immediately.
+
+### Interactive Hotspots
+
+Every important object must be clickable.
+
+Examples:
+- RSA key → explain RSA.
+- ECC curve → explain elliptic curve cryptography.
+- Quantum processor → explain qubits and quantum algorithms.
+- Certificate → reveal certificate details.
+- Dependency → reveal cryptographic dependencies.
+- Network connection → display TLS cryptography.
+- HNDL archive → explain long-term confidentiality exposure.
+- ML-KEM → explain post-quantum key establishment.
+- ML-DSA → explain post-quantum signatures.
+- QGUARD HELIX Core → reveal the platform's defense capabilities.
+
+Each hotspot should open a polished glassmorphism information card containing:
+- Object name.
+- Technical description.
+- Security implications.
+- Visual illustration.
+- Risk or protection classification.
+- Recommended next action.
+
+---
+
+## 8. 3D ANIMATION AND MOTION GRAPHICS REQUIREMENTS
+
+The quality of this experience depends heavily on its visual execution.
+
+Implement:
+
+**Quantum animations**
+- Rotating qubit structures.
+- Entanglement-inspired connections.
+- Interference waveforms.
+- Animated quantum circuits.
+- Particle simulations.
+- Energy fields.
+
+**Cryptographic animations**
+- Encryption and decryption.
+- Public/private key exchanges.
+- Hash generation.
+- SHA-256 and SHA-384 hash visualizations.
+- RSA mathematical representations.
+- ECC point multiplication.
+- Digital signature generation and verification.
+- Certificate-chain animations.
+- TLS handshake visualization.
+
+**Network animations**
+- Flowing encrypted packets.
+- Animated network nodes.
+- Pulsating connection lines.
+- Dynamic data transfer.
+- Dependency relationships.
+- Real-time-style telemetry effects.
+
+**Migration animations**
+- Vulnerable algorithms highlighted in red or amber.
+- Migration routes illuminated in violet.
+- PQC components activated in cyan.
+- Secure connections progressively restored.
+- Final infrastructure transformed into a coherent quantum-resilient network.
+
+Use advanced shaders, procedural geometry, particle systems, emissive materials, physically inspired lighting, bloom, and cinematic camera movement where performance permits.
+
+Animations must be smooth, purposeful, and synchronized with the educational narrative.
+
+Avoid excessive random particles or decorative animations that do not explain anything.
+
+---
+
+## 9. TECHNICAL IMPLEMENTATION
+
+IMPORTANT: Build this inside the existing QGUARD HELIX repository.
+
+Do not create a disconnected prototype or replace the existing application architecture.
+
+First inspect the existing:
+- React and Vite application.
+- Routing architecture.
+- Global styles and themes.
+- Component library.
+- Brand assets and logo.
+- Existing animation libraries.
+- Existing Three.js or WebGL dependencies.
+- Existing Quantum Helix visual assets.
+- Dashboard components and available platform modules.
+
+Prefer existing dependencies and components.
+
+Use Three.js or React Three Fiber when appropriate and compatible with the existing project. If an additional 3D dependency is required, justify it and keep the dependency footprint controlled.
+
+Maintain the existing application architecture and styling conventions.
+
+Create a dedicated page, preferably:
+
+`/quantum-simulation`
+
+Reuse the existing brand system and navigation where appropriate.
+
+Use reusable components for:
+- QuantumCore.
+- QuantumComputerScene.
+- RSASimulation.
+- ECCSimulation.
+- CertificateVisualization.
+- CryptographicDependencyGraph.
+- HNDLVisualization.
+- QuantumExposureGraph.
+- PQCMigrationScene.
+- SecureInfrastructureScene.
+- SimulationControls.
+- InteractiveHotspots.
+- Minimap.
+- WalkthroughNavigation.
+- NarrationPanel.
+
+The 3D scene must support smooth transitions between all environments.
+
+Implement efficient rendering and animation using an appropriate render loop.
+
+Do not update React state on every animation frame when imperative rendering or refs are more appropriate.
+
+Use proper resource disposal for geometries, materials, textures, workers, and event listeners.
+
+Do not allow WebGL resources to leak when switching scenes.
+
+### Visual assets
+
+Prefer procedural 3D geometry, custom shader effects, SVG overlays, and purpose-built visual assets.
+
+Use existing QGUARD HELIX assets wherever appropriate.
+
+Do not use unrelated generic stock images as substitutes for interactive 3D objects.
+
+The scenes must remain visually coherent and aligned with the QGUARD HELIX brand.
+
+---
+
+## 10. EDUCATIONAL AND CRYPTOGRAPHIC ACCURACY REQUIREMENTS
+
+This section is mandatory.
+
+Do not misrepresent quantum computing or cryptographic security.
+
+1. Shor's Algorithm threatens RSA through integer factorization and ECC through discrete logarithms on a sufficiently capable quantum computer.
+2. ECDH and ECDSA depend on elliptic-curve security assumptions that are vulnerable to Shor's Algorithm.
+3. Digital certificates are not themselves encryption algorithms. The underlying public keys, signature algorithms, certificate chains, trust infrastructure, and validation processes need migration consideration.
+4. Grover's Algorithm provides a quadratic speedup for generic unstructured search; it does not instantly break AES or SHA-2/SHA-3.
+5. AES-256 remains a suitable post-quantum-conscious symmetric encryption choice, subject to proper key management and implementation.
+6. Hash algorithms need appropriate security-strength evaluation, including their output lengths and the distinction between preimage and collision resistance.
+7. ML-KEM is a Key-Encapsulation Mechanism, not a digital signature algorithm or a conventional public-key encryption algorithm.
+8. ML-DSA is a digital signature algorithm.
+9. SLH-DSA is a stateless hash-based digital signature algorithm.
+10. Post-Quantum Cryptography operates on conventional computing hardware; it does not require an actual quantum computer.
+11. Hybrid cryptography must be presented as a transition strategy with appropriate protocol and interoperability support.
+12. Never claim that QGUARD HELIX performs actual quantum attacks or breaks real RSA/ECC keys.
+
+Use these authoritative standards as technical references:
+
+- NIST FIPS 203 — ML-KEM.
+- NIST FIPS 204 — ML-DSA.
+- NIST FIPS 205 — SLH-DSA.
+- NIST Post-Quantum Cryptography Migration Guidance.
+
+Do not invent security guarantees, algorithm compatibility, migration results, or compliance certifications.
+
+---
+
+## 11. DEMONSTRATION MODE AND PLATFORM INTEGRATION
+
+Provide two clearly distinguished operating modes.
+
+**MODE A — EDUCATIONAL SIMULATION**
+
+Available to public visitors.
+
+- Use deterministic demonstration assets.
+- Allow users to explore all educational simulations.
+- Show illustrative cryptographic assets and vulnerabilities.
+- Allow conceptual migration and transformation.
+- Clearly mark results as SIMULATED.
+- Do not execute real scans.
+- Do not make production changes.
+- Do not generate false live telemetry.
+
+**MODE B — QGUARD HELIX PLATFORM EXPERIENCE**
+
+When appropriately authenticated and connected to the existing platform:
+
+- Reuse actual platform data where supported.
+- Respect the selected organization and asset scope.
+- Read actual cryptographic inventory and scan results.
+- Display real certificate and dependency relationships.
+- Show actual remediation and migration states.
+- Link the relevant QGUARD HELIX dashboard modules.
+- Respect authorization, RBAC, RLS, and tenant isolation.
+
+Do not fabricate data or create new backend capabilities merely to make the interface appear functional.
+
+Any capability not currently implemented must be clearly identified as a conceptual demonstration or planned integration.
+
+---
+
+## 12. ACCESSIBILITY, RESPONSIVENESS AND PERFORMANCE
+
+The experience must work on:
+- Desktop computers.
+- Large monitors.
+- Laptops.
+- Tablets.
+- Mobile devices.
+
+Requirements:
+- Responsive layout.
+- Adaptive 3D quality.
+- Graceful WebGL fallback.
+- Reduced-motion support.
+- Keyboard navigation.
+- Accessible controls.
+- Readable text and contrast.
+- Loading indicators.
+- Scene loading progress.
+- GPU resource management.
+- Smooth transitions.
+- No unnecessary page scrollbars.
+- No broken layouts or horizontal overflow.
+
+On lower-powered devices, reduce particle counts, shader complexity, post-processing, and render resolution without compromising the essential walkthrough.
+
+Provide a fallback experience when WebGL or advanced motion features are unavailable.
+
+---
+
+## 13. ACCEPTANCE CRITERIA
+
+The task is complete only when all of the following are verified.
+
+1. The experience opens with a visually impressive interactive 3D enterprise infrastructure.
+2. The visitor can navigate between all eight environments.
+3. The quantum computing laboratory contains working interactive visualizations.
+4. RSA and ECC simulations explain their respective mathematical security assumptions and quantum threat models.
+5. Certificate, PKI, library, software dependency, and supply-chain relationships can be explored.
+6. The HNDL visualization explains the long-term data confidentiality problem.
+7. Interactive QGUARD HELIX discovery and assessment visuals work.
+8. The quantum exposure graph responds to user interaction.
+9. The PQC migration simulation visibly transforms the exposed infrastructure.
+10. ML-KEM, ML-DSA, and SLH-DSA are accurately explained.
+11. The before-and-after infrastructure comparison works.
+12. All navigation controls, switches, hotspots, and camera transitions work.
+13. Desktop, tablet, and mobile experiences are functional.
+14. Reduced-motion and WebGL fallback modes work.
+15. No fake live backend results are displayed.
+16. The experience does not break existing QGUARD HELIX functionality.
+17. Existing authentication, dashboard routes, scanner integrations, and backend services remain intact.
+18. Linting, type checking, production build, and applicable tests pass.
+
+Perform an implementation review after development.
+
+Do not stop at a visually attractive mockup. The interactive components must work, the educational content must be accurate, and every claimed platform integration must be verified.
+
+---
+
+## 14. FINAL CREATIVE DIRECTION
+
+The visitor should experience this journey:
+
+**DISCOVER → UNDERSTAND → SIMULATE → EXPOSE → PROTECT → MIGRATE → VALIDATE → TRUST**
+
+The quantum computer must visually represent the emerging threat.
+
+The cryptographic infrastructure must visually demonstrate what is at risk.
+
+The Shor's Algorithm simulation must explain why vulnerable public-key cryptography requires migration.
+
+The HNDL environment must demonstrate why organizations should prepare before cryptographically relevant quantum computers become available.
+
+The QGUARD HELIX Core must represent the solution.
+
+The migration environment must demonstrate how vulnerable cryptographic systems can transition toward post-quantum protection.
+
+The final environment must demonstrate the vision of a continuously monitored, cryptographically agile, quantum-resilient enterprise.
+
+**The overall experience should feel like an extraordinary, cinematic journey through the future of cybersecurity — combining an advanced quantum computing laboratory, interactive cryptographic attack simulations, enterprise security architecture, and QGUARD HELIX post-quantum defense technology.**
+
+QGUARD HELIX
+
+SECURING THE PRESENT. PREPARING THE QUANTUM FUTURE.

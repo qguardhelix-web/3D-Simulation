@@ -1,0 +1,6 @@
+{
+  "name": "QGUARD HELIX — Quantum Threat Simulation",
+  "description": "Interactive 3D quantum threat simulation and post-quantum cryptography migration walkthrough exploring Shor's algorithm, PKI exposure, Harvest Now Decrypt Later, and NIST-standardized defense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
